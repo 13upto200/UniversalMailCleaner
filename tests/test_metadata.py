@@ -624,7 +624,6 @@ def test_ascii_four_view_architectural_topology_parity():
 def test_recency_and_badge_currency():
     """Verify 2026-10-03 currency across badges, llms.txt, SBOM, and CHANGELOG."""
     en_content = (ROOT / "README.md").read_text(encoding="utf-8")
-    de_content = (ROOT / "README_de.md").read_text(encoding="utf-8")
     llms_content = (ROOT / "llms.txt").read_text(encoding="utf-8")
     tpl_content = (ROOT / "THIRD_PARTY_LICENSES.md").read_text(encoding="utf-8")
     txt_content = (ROOT / "THIRD_PARTY_LICENSES.txt").read_text(encoding="utf-8")
