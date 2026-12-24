@@ -21,7 +21,7 @@ All contributions must strictly respect our 10 core governance and runtime invar
 7. **Least-Privilege OAuth2 Scopes (`INV-LEASTPRIV-07`)**: Google OAuth2 asks only for minimal required scopes (`gmail.modify`, optional `drive.file` / `drive.metadata.readonly`); no admin or whole-account takeovers.
 8. **Lazy Optional Dependency Boundary (`INV-LAZYLOAD-08`)**: Google client libraries (`google-api-python-client`, `google-auth-oauthlib`) are loaded lazily on demand; IMAP-only users start with zero Google library overhead.
 9. **Secrets-Free Profile Portability (`INV-PORTABLE-09`)**: Exported rule profiles (`profile_exchange.py`) strip all credentials and secrets, enabling safe cross-machine sharing and version-control storage.
-10. **48h Security SLA & 5-Day Triage (`INV-SLA-10`)**: Documented response timeline in `SECURITY.md` committing to 48-hour response and 5-day triage for all reported security vulnerabilities.
+10. **48h Security SLA & 5-Day Triage (`INV-SLA-10`)**: Documented response timeline in `SECURITY.md` aiming for 48-hour response and 5-day triage for all reported security vulnerabilities.
 
 ### Unprivileged User Execution / RunAsInvoker (`INV-USER-02`)
 
@@ -81,7 +81,7 @@ Jeder Beitrag muss unsere 10 Governance- und Laufzeit-Invarianten verbindlich wa
 7. **Minimalprivilegien (`INV-LEASTPRIV-07`)**: Minimale OAuth2-Scopes für Google-Dienste.
 8. **Lazy Loading (`INV-LAZYLOAD-08`)**: Optionale Google-Bibliotheken werden erst bei Bedarf geladen.
 9. **Geheimnisfreier Profilaustausch (`INV-PORTABLE-09`)**: Exportierte Profile enthalten keine Zugangsdaten.
-10. **48h Sicherheits-SLA (`INV-SLA-10`)**: Verbindliche Reaktionszeiten bei Sicherheitsmeldungen.
+10. **48h Sicherheits-SLA (`INV-SLA-10`)**: Angestrebte Reaktionszeiten bei Sicherheitsmeldungen.
 
 ### Unprivilegierter Modus / RunAsInvoker (`INV-USER-02`)
 

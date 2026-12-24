@@ -12,14 +12,11 @@
 [![Plattform: Windows](https://img.shields.io/badge/Plattform-Windows-blue?logo=windows)](#sec-10)
 [![PySide6](https://img.shields.io/badge/UI-PySide6-41cd52)](https://pypi.org/project/PySide6/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](pyproject.toml)
-[![Tests: 117 Bestanden](https://img.shields.io/badge/Tests-117%20Bestanden-brightgreen)](tests)
-[![Sicherheits-SLA: 48h / 5d](https://img.shields.io/badge/Sicherheits--SLA-48h%20%2F%205d-blue)](SECURITY.md)
 [![Organisation: doc-bricks](https://img.shields.io/badge/organisation-doc--bricks-blue)](https://github.com/doc-bricks)
 [![Ökosystem: open-bricks](https://img.shields.io/badge/ökosystem-open--bricks-blue)](https://github.com/open-bricks)
 [![Level 1 SBOM](https://img.shields.io/badge/SBOM-Level%201-success)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-success)](THIRD_PARTY_LICENSES.txt)
 [![Mitwirken](https://img.shields.io/badge/Mitwirken-Leitfaden-orange)](CONTRIBUTING.md)
-[![Zuletzt Geprüft](https://img.shields.io/badge/Zuletzt--Gepr%C3%BCft-2026--10--03-blue)](MARKETING-LOG.txt)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blue)](llms.txt)
 
 > [!NOTE]
@@ -35,7 +32,7 @@
 4. [Kernfähigkeiten & Invarianten](#sec-04)
 5. [Funktions-Highlights & Schutznetze](#sec-05)
 6. [Zielgruppen & Suchintentionen](#sec-06)
-7. [Vergleichsmatrix gegenüber Alternativen](#sec-07)
+7. [Eigenschaften im Überblick](#sec-07)
 8. [Laufzeit-Invarianten & Sicherheitsgarantien](#sec-08)
 9. [Unterstützte Anbieter & Protokolle](#sec-09)
 10. [Schnellstart & Installation](#sec-10)
@@ -144,7 +141,7 @@ flowchart TD
 |  * Permissive Open-Source-Lizenzierung (MIT) mit dynamischer Verlinkungskonformität für PySide6 LGPL-3.0         |
 |  * Multi-Host Cloud-Sync- & Lock-Schutz -- Gehärtete .gitignore, Konfliktkopie-Resistenz, kanonische Lock-Wächter|
 |  * Gesetzlicher Haftungsausschluss nach deutschem Zivilrecht (§ 521 BGB Gefälligkeitsrecht)                       |
-|  * Duale Sicherheitsreaktions-Garantie [INV-SLA-10] -- 48h Reaktions-SLA & 5-Tage-Triage-Zusage                 |
+|  * Duales Sicherheitsreaktions-Ziel [INV-SLA-10] -- 48h Reaktions-SLA & 5-Tage-Triage-Zielfrist                 |
 +===================================================================================================================+
 ```
 
@@ -280,20 +277,20 @@ UniversalMailCleaner adressiert vier zentrale Anwender-Zielgruppen:
 ---
 
 <a id="sec-07"></a><a id="comparative-matrix--alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## 7. ⚖️ Vergleichsmatrix gegenüber Alternativen
+## 7. Eigenschaften im Überblick
 
-| Technische Dimension | UniversalMailCleaner | Cloud-SaaS (Cleanfox / Unroll.me) | Bezahl-Tools (Mailstrom / SaneBox) | Native Clients (Thunderbird / Outlook) | Eigene Skripte (Python / Shell) |
-|---|---|---|---|---|---|
-| **Local-First Zero-Egress** (`INV-LOCAL-01`) | **100% Lokaler Desktop** | Cloud-Server Zwischenschaltung | Cloud-Server Polling | Lokaler / Cloud-Client | Lokale Shell |
-| **Zugangsdaten-Sicherheit** (`INV-CRED-02`) | **Windows DPAPI Tresor** | Cloud-OAuth / Tokens gespeichert | Gespeicherte Zugangsdaten | Lokale Profildatei | Klartext / Umgebungsvariablen |
-| **Sicherer Papierkorbmodus** (`INV-SAFE-03`) | **Standard-Default** | Papierkorb / Abmelde-Link | Papierkorb / Ordner | Manuelles Verschieben | Gefährliches EXPUNGE |
-| **Transaktionales Undo** (`INV-UNDO-04`) | **1-Klick UID-Rollback** | Keines | Begrenztes Sitzungs-Undo | Kein / Manuelles Ziehen | Nicht umkehrbar |
-| **Hard-Delete Bestätigung** (`INV-CONFIRM-05`) | **Verpflichtender Dialog** | Sofortige Löschung | Sofortige Löschung | Einstellungsabhängig | Kein Schutznetz |
-| **Erzwungenes TLS 1.3** (`INV-TLS-06`) | **Strikt IMAP4_SSL:993** | Anbieter-Standard | Anbieter-Standard | Konfigurationssache | Skriptabhängig |
-| **Minimaler OAuth-Scope** (`INV-LEASTPRIV-07`) | **Nur gmail.modify** | Vollzugriff Mailbox | Vollzugriff Konto | Vollzugriff Client | API-Schlüssel |
-| **Lazy Loading** (`INV-LAZYLOAD-08`) | **Dynamischer Google-Import** | Schwerer Cloud-Stack | Schwerer Cloud-Stack | Monolithische App | Nacktes Skript |
-| **Geheimnisfreie Profile** (`INV-PORTABLE-09`) | **Integrierter Import/Export** | Proprietärer Cloud-Sync | Cloud-Konto Bindung | Manuelle Profilkopie | Keine |
-| **Sicherheits-SLA** (`INV-SLA-10`) | **48h / 5d Öffentliches SLA** | Nicht veröffentlicht | Standard Support | Öffentlicher Bugtracker | Keine |
+| Technische Dimension | UniversalMailCleaner |
+|---|---|
+| **Local-First Zero-Egress** (`INV-LOCAL-01`) | **100% Lokaler Desktop** |
+| **Zugangsdaten-Sicherheit** (`INV-CRED-02`) | **Windows DPAPI Tresor** |
+| **Sicherer Papierkorbmodus** (`INV-SAFE-03`) | **Standard-Default** |
+| **Transaktionales Undo** (`INV-UNDO-04`) | **1-Klick UID-Rollback** |
+| **Hard-Delete Bestätigung** (`INV-CONFIRM-05`) | **Verpflichtender Dialog** |
+| **Erzwungenes TLS 1.3** (`INV-TLS-06`) | **Strikt IMAP4_SSL:993** |
+| **Minimaler OAuth-Scope** (`INV-LEASTPRIV-07`) | **Nur gmail.modify** |
+| **Lazy Loading** (`INV-LAZYLOAD-08`) | **Dynamischer Google-Import** |
+| **Geheimnisfreie Profile** (`INV-PORTABLE-09`) | **Integrierter Import/Export** |
+| **Sicherheits-SLA** (`INV-SLA-10`) | **48h / 5d Öffentliches SLA** |
 
 ---
 
@@ -440,4 +437,4 @@ Kanonische Urheberrechtsangaben sind in der Datei [`NOTICE`](NOTICE) hinterlegt.
 Diese Software wird unentgeltlich und im Sinne des deutschen Gefälligkeitsrechts (§ 521 BGB) bereitgestellt. Die Haftung des Autors ist auf Vorsatz und grobe Fahrlässigkeit beschränkt. Die Nutzung erfolgt auf eigenes Risiko, insbesondere hinsichtlich der endgültigen Löschung von E-Mails im Permanent-Delete-Modus.
 
 ### 48-Stunden Sicherheits-Reaktions-SLA
-Wir verpflichten uns, alle Sicherheitsmeldungen innerhalb von **48 Stunden** zu bestätigen und innerhalb von **5 Werktagen** eine Ersteinschätzung gemäß [`SECURITY.md`](SECURITY.md) bereitzustellen.
+Wir bemühen uns, alle Sicherheitsmeldungen innerhalb von **48 Stunden** zu bestätigen und innerhalb von **5 Werktagen** eine Ersteinschätzung gemäß [`SECURITY.md`](SECURITY.md) bereitzustellen.

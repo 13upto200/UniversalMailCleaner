@@ -66,7 +66,7 @@ requirements.txt. Packaging tools (pip, setuptools, wheel) excluded.
 | INV-LEASTPRIV-07 | Least-Privilege OAuth2 Scopes | gmail_service.py | Minimal scopes requested (gmail.modify); full admin access or wider account takeovers avoided. |
 | INV-LAZYLOAD-08 | Lazy Optional Dependency Boundary | gmail_service.py | Google client modules imported on-demand; zero startup overhead for standard IMAP accounts. |
 | INV-PORTABLE-09 | Secrets-Free Profile Portability | profile_exchange.py | Profile import/export strips all credentials; safe for version control and cross-machine sync. |
-| INV-SLA-10 | 48h Security SLA & 5-Day Triage | SECURITY.md | Documented 48-hour response and 5-day triage commitment with defined escalation channels. |
+| INV-SLA-10 | 48h Security SLA & 5-Day Triage | SECURITY.md | Documented 48-hour response and 5-day triage goal with defined escalation channels. |
 
 ================================================================================
 3. RUNASINVOKER UNPRIVILEGED USER MODE & STATUTORY NOTICE

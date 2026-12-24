@@ -29,7 +29,7 @@ This inventory is derived directly from `pyproject.toml`, `requirements.txt`, an
 | `INV-LEASTPRIV-07` | Permission | **Least-Privilege OAuth2 Scopes** | Google OAuth2 asks only for minimal required scopes (`gmail.modify`, optional `drive.file` / `drive.metadata.readonly`); no admin or whole-account takeovers. |
 | `INV-LAZYLOAD-08` | Runtime | **Lazy Optional Dependency Boundary** | Google client libraries (`google-api-python-client`, `google-auth-oauthlib`) are loaded lazily on demand; IMAP-only users start with zero Google library overhead. |
 | `INV-PORTABLE-09` | Portability | **Secrets-Free Profile Portability** | Exported rule profiles (`profile_exchange.py`) strip all credentials and secrets, enabling safe cross-machine sharing and version-control storage. |
-| `INV-SLA-10` | Governance | **48h Security SLA & 5-Day Triage** | Documented response timeline in `SECURITY.md` committing to 48-hour response and 5-day triage for all reported security vulnerabilities. |
+| `INV-SLA-10` | Governance | **48h Security SLA & 5-Day Triage** | Documented response timeline in `SECURITY.md` aiming for 48-hour response and 5-day triage for all reported security vulnerabilities. |
 
 ---
 
@@ -120,4 +120,4 @@ This inventory is derived directly from `pyproject.toml`, `requirements.txt`, an
 | `INV-LEASTPRIV-07` | Least-Privilege OAuth2 Scopes | `gmail_service.py` | Minimal scopes requested (`gmail.modify`); full admin access or wider account takeovers avoided. |
 | `INV-LAZYLOAD-08` | Lazy Optional Dependency Boundary | `gmail_service.py` | Google client modules imported on-demand; zero startup overhead for standard IMAP accounts. |
 | `INV-PORTABLE-09` | Secrets-Free Profile Portability | `profile_exchange.py` | Profile import/export strips all credentials; safe for version control and cross-machine sync. |
-| `INV-SLA-10` | 48h Security SLA & 5-Day Triage | `SECURITY.md` | Documented 48-hour response and 5-day triage commitment with defined escalation channels. |
+| `INV-SLA-10` | 48h Security SLA & 5-Day Triage | `SECURITY.md` | Documented 48-hour response and 5-day triage goal with defined escalation channels. |

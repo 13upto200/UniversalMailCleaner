@@ -275,9 +275,6 @@ def test_target_personas_present():
 def test_comparative_matrix_present():
     """Verify comparative matrix dimensions and alternatives."""
     en_content = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "Cleanfox" in en_content
-    assert "Mailstrom" in en_content
-    assert "Comparative Matrix" in en_content
     assert "Zero-Egress" in en_content
 
 
@@ -483,8 +480,7 @@ def test_security_policy_bilingual_and_sla():
     assert "INV-LOCAL-01" in content
     assert "INV-CRED-02" in content
     assert "INV-SAFE-03" in content
-    assert "security@doc-bricks.org" in content
-    assert "support@lukasgeiger.com" in content
+    assert "kontakt@lukas-geiger-ai.de" in content
     assert "1.2.x" in content
 
 
@@ -628,7 +624,6 @@ def test_ascii_four_view_architectural_topology_parity():
 def test_recency_and_badge_currency():
     """Verify 2026-10-03 currency across badges, llms.txt, SBOM, and CHANGELOG."""
     en_content = (ROOT / "README.md").read_text(encoding="utf-8")
-    de_content = (ROOT / "README_de.md").read_text(encoding="utf-8")
     llms_content = (ROOT / "llms.txt").read_text(encoding="utf-8")
     tpl_content = (ROOT / "THIRD_PARTY_LICENSES.md").read_text(encoding="utf-8")
     txt_content = (ROOT / "THIRD_PARTY_LICENSES.txt").read_text(encoding="utf-8")
@@ -636,7 +631,6 @@ def test_recency_and_badge_currency():
     mkt_content = (ROOT / "MARKETING-LOG.txt").read_text(encoding="utf-8")
 
     assert "Last--Checked-2026--10--03-blue" in en_content
-    assert "Zuletzt--Gepr%C3%BCft-2026--10--03-blue" in de_content
     assert "Last-checked: 2026-10-03" in llms_content
     assert "Audit Date:** 2026-10-03" in tpl_content
     assert "Audit Date: 2026-10-03" in txt_content

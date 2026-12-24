@@ -12,8 +12,6 @@
 [![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue?logo=windows)](#quick-start--setup)
 [![PySide6](https://img.shields.io/badge/UI-PySide6-41cd52)](https://pypi.org/project/PySide6/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](pyproject.toml)
-[![Tests: 117 Passed](https://img.shields.io/badge/Tests-117%20Passed-brightgreen)](tests)
-[![Security SLA: 48h / 5d](https://img.shields.io/badge/Security%20SLA-48h%20%2F%205d-blue)](SECURITY.md)
 [![Organization: doc-bricks](https://img.shields.io/badge/organization-doc--bricks-blue)](https://github.com/doc-bricks)
 [![Ecosystem: open-bricks](https://img.shields.io/badge/ecosystem-open--bricks-blue)](https://github.com/open-bricks)
 [![Level 1 SBOM](https://img.shields.io/badge/SBOM-Level%201-success)](THIRD_PARTY_LICENSES.md)
@@ -35,7 +33,7 @@
 4. [Core Capabilities & Invariants](#sec-04)
 5. [Feature Highlights & Safety Nets](#sec-05)
 6. [Target Personas & Search Intent](#sec-06)
-7. [Comparative Matrix vs. Alternatives](#sec-07)
+7. [At a glance](#sec-07)
 8. [Runtime Invariants & Security Guarantees](#sec-08)
 9. [Supported Providers & Protocols](#sec-09)
 10. [Quick Start & Setup](#sec-10)
@@ -144,7 +142,7 @@ flowchart TD
 |  * Permissive Open-Source Licensing (MIT) with dynamic linking compliance for PySide6 LGPL-3.0                    |
 |  * Multi-Host Cloud-Sync & Lock Shielding -- Hardened .gitignore, conflict-copy resistance, canonical lock guards|
 |  * Statutory Liability Limitation under German Civil Code (§ 521 BGB Gefälligkeitsrecht)                         |
-|  * Dual Security Response Commitment [INV-SLA-10] -- 48h initial response SLA & 5-day triage commitment           |
+|  * Dual Security Response Goal [INV-SLA-10] -- 48h initial response SLA & 5-day triage goal                       |
 +===================================================================================================================+
 ```
 
@@ -232,7 +230,7 @@ UniversalMailCleaner is built around 10 verifiable security, architectural, and 
 | `INV-LEASTPRIV-07` | Permission | **Least-Privilege OAuth2 Scopes** | Google OAuth2 asks only for minimal required scopes (`gmail.modify`, optional `drive.file` / `drive.metadata.readonly`); no administrative takeovers. |
 | `INV-LAZYLOAD-08` | Runtime | **Lazy Optional Dependency Boundary** | Google client libraries (`google-api-python-client`, `google-auth-oauthlib`) are loaded lazily on demand; IMAP-only users start with zero Google library overhead. |
 | `INV-PORTABLE-09` | Portability | **Secrets-Free Profile Portability** | Exported rule profiles (`profile_exchange.py`) strip all credentials and secrets, enabling safe cross-machine sharing and version-control storage. |
-| `INV-SLA-10` | Governance | **48h Security SLA & 5-Day Triage** | Documented response timeline in `SECURITY.md` committing to 48-hour response and 5-day triage for all reported security vulnerabilities. |
+| `INV-SLA-10` | Governance | **48h Security SLA & 5-Day Triage** | Documented response timeline in `SECURITY.md` aiming for 48-hour response and 5-day triage for all reported security vulnerabilities. |
 
 ---
 
@@ -280,20 +278,20 @@ UniversalMailCleaner is engineered to solve acute pain points for four defined u
 ---
 
 <a id="sec-07"></a><a id="comparative-matrix--alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## 7. ⚖️ Comparative Matrix vs. Alternatives
+## 7. At a glance
 
-| Technical Dimension | UniversalMailCleaner | Cloud SaaS (Cleanfox / Unroll.me) | Paid Sweepers (Mailstrom / SaneBox) | Native Clients (Thunderbird / Outlook) | Custom Shell Scripts (Python / curl) |
-|---|---|---|---|---|---|
-| **Local-First Zero-Egress** (`INV-LOCAL-01`) | **100% Local Desktop** | Cloud Server Intermediary | Cloud Server Polling | Local / Cloud Client | Local Shell |
-| **Credential Security** (`INV-CRED-02`) | **Windows DPAPI Vault** | Cloud OAuth / Tokens Stored | Stored Cloud Credentials | Local profile file | Plaintext or Environment |
-| **Safe Trash Mode** (`INV-SAFE-03`) | **Standard Default** | Trash / Unsubscribe link | Trash / Custom folder | Manual trash move | Hard EXPUNGE danger |
-| **Transactional Undo** (`INV-UNDO-04`) | **1-Click UID Rollback** | None | Limited session undo | None / Manual drag | Irreversible |
-| **Purge Confirmation** (`INV-CONFIRM-05`) | **Mandatory Dialog** | Instant hard delete | Instant hard delete | Settings-dependent | No guard |
-| **Enforced TLS 1.3** (`INV-TLS-06`) | **Strict IMAP4_SSL:993** | Provider standard | Provider standard | Optional configuration | Script-dependent |
-| **Minimal OAuth Scope** (`INV-LEASTPRIV-07`) | **gmail.modify only** | Full mailbox read/write | Full account access | Full client access | API key or token |
-| **Lazy Loading** (`INV-LAZYLOAD-08`) | **Dynamic Google imports** | Heavy cloud backend | Heavy cloud backend | Monolithic application | Bare script |
-| **Secrets-Free Profiles** (`INV-PORTABLE-09`) | **Built-in Export/Import** | Proprietary cloud sync | Cloud account locking | Manual profile copy | None |
-| **Vulnerability SLA** (`INV-SLA-10`) | **48h / 5d Public SLA** | Undisclosed | Standard commercial | Open bug tracker | None |
+| Technical Dimension | UniversalMailCleaner |
+|---|---|
+| **Local-First Zero-Egress** (`INV-LOCAL-01`) | **100% Local Desktop** |
+| **Credential Security** (`INV-CRED-02`) | **Windows DPAPI Vault** |
+| **Safe Trash Mode** (`INV-SAFE-03`) | **Standard Default** |
+| **Transactional Undo** (`INV-UNDO-04`) | **1-Click UID Rollback** |
+| **Purge Confirmation** (`INV-CONFIRM-05`) | **Mandatory Dialog** |
+| **Enforced TLS 1.3** (`INV-TLS-06`) | **Strict IMAP4_SSL:993** |
+| **Minimal OAuth Scope** (`INV-LEASTPRIV-07`) | **gmail.modify only** |
+| **Lazy Loading** (`INV-LAZYLOAD-08`) | **Dynamic Google imports** |
+| **Secrets-Free Profiles** (`INV-PORTABLE-09`) | **Built-in Export/Import** |
+| **Vulnerability SLA** (`INV-SLA-10`) | **48h / 5d Public SLA** |
 
 ---
 
@@ -440,4 +438,4 @@ Canonical attribution and notices are declared in the root [`NOTICE`](NOTICE) fi
 Diese Software wird unentgeltlich und im Sinne des deutschen Gefälligkeitsrechts (§ 521 BGB) bereitgestellt. Die Haftung des Autors ist auf Vorsatz und grobe Fahrlässigkeit beschränkt. Die Nutzung erfolgt auf eigenes Risiko, insbesondere hinsichtlich der endgültigen Löschung von E-Mails im Permanent-Delete-Modus.
 
 ### 48-Hour Security Response SLA
-We commit to acknowledging all vulnerability and security reports within **48 hours** and providing an initial triage classification within **5 business days** per [`SECURITY.md`](SECURITY.md).
+We aim to acknowledge all vulnerability and security reports within **48 hours** and to provide an initial triage classification within **5 business days** per [`SECURITY.md`](SECURITY.md).
