@@ -438,4 +438,4 @@ Canonical attribution and notices are declared in the root [`NOTICE`](NOTICE) fi
 Diese Software wird unentgeltlich und im Sinne des deutschen Gefälligkeitsrechts (§ 521 BGB) bereitgestellt. Die Haftung des Autors ist auf Vorsatz und grobe Fahrlässigkeit beschränkt. Die Nutzung erfolgt auf eigenes Risiko, insbesondere hinsichtlich der endgültigen Löschung von E-Mails im Permanent-Delete-Modus.
 
 ### 48-Hour Security Response SLA
-We aim to acknowledge all vulnerability and security reports within **48 hours** and providing an initial triage classification within **5 business days** per [`SECURITY.md`](SECURITY.md).
+We aim to acknowledge all vulnerability and security reports within **48 hours** and to provide an initial triage classification within **5 business days** per [`SECURITY.md`](SECURITY.md).
